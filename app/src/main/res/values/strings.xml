@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">KartApp385499</string>
+    <string name="Title_app">KartApp</string>
+    <string name="adresse">Adresse</string>
+    <string name="beskrivelse">Beskrivelse</string>
+    <string name="Legg_til">Legg til plass</string>
+    <string name="Valgt_ny_plass">Legg til ny plass</string>
+    <string name="Avbryt">Avbryt</string>
+    <string name="info_app">Trykk på kartet for å se tidligere lagrede steder eller legg til nye!</string>
+    <string name="ok">Ok</string>
+    <string name="Informasjon">Informasjon om:</string>
+
+</resources>
